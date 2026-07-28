@@ -1,0 +1,79 @@
+﻿question,expected_answer
+What is Artificial Intelligence?,"Artificial Intelligence is the simulation of human intelligence by machines that enables them to learn, reason, solve problems, and make decisions."
+Define Artificial Intelligence.,Artificial Intelligence is a branch of computer science that develops intelligent systems capable of performing tasks that normally require human intelligence.
+What are the goals of Artificial Intelligence?,"The goals of Artificial Intelligence are to create systems that can learn, reason, solve problems, understand language, perceive their environment, and make intelligent decisions."
+What are the characteristics of Artificial Intelligence?,"Artificial Intelligence is characterized by learning, reasoning, problem-solving, perception, natural language understanding, knowledge representation, and autonomous decision-making."
+Explain the history of Artificial Intelligence.,"Artificial Intelligence began in the 1950s with symbolic AI, progressed through expert systems, machine learning, and deep learning, and continues to advance with generative AI."
+What are the different types of Artificial Intelligence?,"The main types of Artificial Intelligence are Narrow AI, General AI, and Super AI."
+What is Narrow AI?,Narrow AI is designed to perform a specific task and cannot perform tasks beyond its programmed capability.
+What is General AI?,General AI is a theoretical form of AI capable of performing any intellectual task that a human can perform.
+What is Super AI?,Super AI is a hypothetical form of AI that surpasses human intelligence in every aspect.
+What are the applications of Artificial Intelligence?,"Artificial Intelligence is used in healthcare, finance, education, robotics, autonomous vehicles, recommendation systems, and natural language processing."
+What are the advantages of Artificial Intelligence?,"Artificial Intelligence improves efficiency, automates repetitive tasks, reduces human error, and enables better decision-making."
+What are the disadvantages of Artificial Intelligence?,"Artificial Intelligence can be expensive, may cause job displacement, requires large amounts of data, and can introduce ethical concerns."
+What is Machine Learning?,Machine Learning is a subset of Artificial Intelligence that enables computers to learn patterns from data and improve without explicit programming.
+Differentiate Artificial Intelligence and Machine Learning.,"Artificial Intelligence is the broader field of creating intelligent systems, while Machine Learning is a subset that learns from data to make predictions or decisions."
+What are the challenges of Artificial Intelligence?,"Challenges include data privacy, bias, explainability, computational cost, security, and ethical concerns."
+What is supervised learning?,Supervised learning is a machine learning approach where a model learns from labeled training data to make predictions.
+What is unsupervised learning?,Unsupervised learning is a machine learning approach where a model discovers hidden patterns from unlabeled data.
+What is reinforcement learning?,Reinforcement learning is a machine learning technique in which an agent learns by interacting with an environment and receiving rewards or penalties.
+What is Deep Learning?,Deep Learning is a subset of Machine Learning that uses multi-layer artificial neural networks to automatically learn features from data.
+Define Deep Learning.,Deep Learning is a branch of Machine Learning that uses deep neural networks with multiple hidden layers to learn complex patterns from data.
+How does Deep Learning differ from Machine Learning?,"Deep Learning automatically learns features using deep neural networks, while traditional Machine Learning often requires manual feature engineering."
+What is an Artificial Neural Network?,An Artificial Neural Network is a computing model inspired by the human brain that consists of interconnected neurons organized into layers.
+What are the applications of Deep Learning?,"Deep Learning is used in image recognition, speech recognition, natural language processing, autonomous vehicles, healthcare, and recommendation systems."
+What are the advantages of Deep Learning?,"Deep Learning automatically extracts features, handles complex data, and achieves high accuracy for large datasets."
+What are the disadvantages of Deep Learning?,"Deep Learning requires large datasets, high computational resources, longer training time, and is difficult to interpret."
+What is a neuron in Deep Learning?,"A neuron is the basic computational unit of a neural network that receives inputs, applies weights and an activation function, and produces an output."
+What is an activation function?,An activation function determines whether a neuron should be activated by transforming its input into an output.
+What is the ReLU activation function?,"ReLU, or Rectified Linear Unit, outputs the input if it is positive and zero otherwise, making training faster and reducing the vanishing gradient problem."
+What is the sigmoid activation function?,The sigmoid activation function maps input values into the range of 0 to 1 and is commonly used for binary classification.
+What is the softmax function?,The softmax function converts a vector of values into probability scores that sum to one and is commonly used in multi-class classification.
+What is forward propagation?,Forward propagation is the process of passing input data through the neural network to compute predictions.
+What is backpropagation?,Backpropagation is the process of updating neural network weights by propagating prediction errors backward through the network.
+What is gradient descent?,Gradient descent is an optimization algorithm used to minimize the loss function by iteratively updating model parameters.
+What is the learning rate?,The learning rate is a hyperparameter that controls the size of weight updates during model training.
+What is an epoch?,An epoch is one complete pass of the entire training dataset through the learning algorithm.
+What is a batch?,A batch is a subset of the training dataset processed together before updating the model parameters.
+What is overfitting?,"Overfitting occurs when a model learns the training data too well, including noise, resulting in poor performance on unseen data."
+What is underfitting?,"Underfitting occurs when a model is too simple to capture patterns in the training data, leading to poor performance."
+How can overfitting be reduced?,"Overfitting can be reduced using techniques such as dropout, regularization, data augmentation, early stopping, and increasing the amount of training data."
+What is regularization?,Regularization is a technique used to prevent overfitting by adding a penalty term to the loss function to reduce model complexity.
+What is dropout in Deep Learning?,Dropout is a regularization technique that randomly deactivates neurons during training to improve generalization and prevent overfitting.
+What is a Convolutional Neural Network (CNN)?,A Convolutional Neural Network is a deep learning model designed for processing image data using convolution and pooling operations.
+What are the applications of CNN?,"CNNs are used in image classification, object detection, face recognition, medical imaging, and video analysis."
+What is a Recurrent Neural Network (RNN)?,A Recurrent Neural Network is a neural network designed to process sequential data by maintaining information from previous inputs.
+What is Long Short-Term Memory (LSTM)?,LSTM is a type of Recurrent Neural Network that can learn long-term dependencies by using memory cells and gating mechanisms.
+What is a Transformer model?,A Transformer is a deep learning architecture that processes sequences using self-attention instead of recurrent connections.
+What is self-attention?,Self-attention is a mechanism that allows a model to determine the importance of different words or tokens in a sequence when generating representations.
+What is tokenization?,"Tokenization is the process of splitting text into smaller units such as words, subwords, or characters for model processing."
+What is Natural Language Processing (NLP)?,"Natural Language Processing is a field of Artificial Intelligence that enables computers to understand, interpret, and generate human language."
+What is Computer Vision?,Computer Vision is a field of Artificial Intelligence that enables computers to interpret and analyze images and videos.
+What is image classification?,Image classification is the task of assigning a predefined class label to an entire image.
+What is object detection?,Object detection is the task of identifying and locating multiple objects within an image using bounding boxes.
+What is image segmentation?,Image segmentation is the process of dividing an image into meaningful regions or segments for detailed analysis.
+What is transfer learning?,Transfer learning is a technique where a pre-trained model is adapted for a new but related task to improve performance and reduce training time.
+What is feature extraction?,Feature extraction is the process of identifying and selecting meaningful characteristics from raw data for machine learning models.
+What is data preprocessing?,"Data preprocessing is the process of cleaning, transforming, and preparing raw data before training a machine learning model."
+What is feature engineering?,"Feature engineering is the process of creating, selecting, or transforming features to improve the performance of machine learning models."
+What is data augmentation?,"Data augmentation is the process of creating additional training data by applying transformations such as rotation, flipping, cropping, or scaling to improve model generalization."
+What is the purpose of embeddings?,Embeddings convert text or other data into dense numerical vectors that capture semantic meaning for efficient similarity comparison.
+What is cosine similarity?,Cosine similarity is a metric that measures the similarity between two vectors based on the cosine of the angle between them.
+What is vector search?,Vector search retrieves the most semantically similar documents by comparing vector embeddings instead of exact keywords.
+What is FAISS?,FAISS (Facebook AI Similarity Search) is a library for efficient similarity search and clustering of high-dimensional vectors.
+What is Retrieval-Augmented Generation (RAG)?,Retrieval-Augmented Generation is an AI approach that retrieves relevant information from external documents and uses it to generate accurate responses.
+How does RAG work?,"RAG retrieves relevant document chunks using vector search, supplies them as context to a language model, and generates an answer based on the retrieved information."
+What are the components of a RAG system?,"A RAG system consists of document loading, text chunking, embeddings, a vector database, a retriever, and a large language model."
+What is chunking in RAG?,Chunking is the process of splitting large documents into smaller pieces so that relevant information can be retrieved efficiently.
+Why is chunk overlap used?,Chunk overlap preserves context between adjacent chunks and reduces the loss of important information at chunk boundaries.
+What are embeddings in RAG?,Embeddings in RAG are vector representations of document chunks and queries used for semantic similarity search.
+What is a vector database?,A vector database stores embeddings and enables fast semantic similarity search for information retrieval.
+How does semantic search work?,Semantic search retrieves documents based on meaning by comparing embeddings instead of relying only on keyword matching.
+What is a cross encoder?,A cross encoder is a re-ranking model that evaluates a query and document together to produce a more accurate relevance score.
+Why is re-ranking used in RAG?,Re-ranking improves retrieval quality by ordering the retrieved documents according to their semantic relevance before passing them to the language model.
+What is hallucination in Large Language Models?,"Hallucination occurs when a language model generates information that is incorrect, unsupported, or not present in the provided context."
+How can hallucinations be reduced in RAG?,"Hallucinations can be reduced by retrieving relevant context, using high-quality embeddings, effective re-ranking, and instructing the model to answer only from the retrieved documents."
+Why are source documents displayed in a RAG system?,"Source documents are displayed to improve transparency, allow verification of answers, and increase user trust in the generated response."
+What is Ollama?,Ollama is a platform for running large language models locally on a computer without requiring cloud-based inference.
+What is Qwen2.5?,"Qwen2.5 is a family of large language models developed by Alibaba that supports tasks such as question answering, reasoning, coding, and text generation."
+How does a chatbot retrieve answers from uploaded PDFs?,"A chatbot loads the PDFs, splits them into chunks, generates embeddings, stores them in a vector database, retrieves the most relevant chunks using semantic search, optionally re-ranks them, and uses a language model to generate an answer based on the retrieved context."
